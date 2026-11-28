@@ -91,6 +91,25 @@
       ]
     },
     {
+      "id": "castify",
+      "name": "Castify",
+      "description": "インターネットラジオプレイヤー",
+      "path": "/motivnavi/castify",
+      "repo": "https://github.com/jikantoki/castify",
+      "post_update": [
+        {
+          "label": ".deb をビルド (build.sh)",
+          "command": ["./build.sh"],
+          "as": "root"
+        },
+        {
+          "label": ".deb をインストール (dist/castify.deb)",
+          "command": ["env", "DEBIAN_FRONTEND=noninteractive", "apt-get", "install", "-y", "--reinstall", "-o", "Dpkg::Use-Pty=0", "./dist/castify.deb"],
+          "as": "root"
+        }
+      ]
+    },
+    {
       "id": "updater",
       "name": "Motivnavi Updater",
       "description": "このアップデーター自身",
