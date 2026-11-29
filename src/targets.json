@@ -110,6 +110,25 @@
       ]
     },
     {
+      "id": "surface-driver-installer",
+      "name": "Surface Driver Installer",
+      "description": "Surface 用ドライバー (linux-surface) の導入・削除ツール",
+      "path": "/motivnavi/surface-driver-installer",
+      "repo": "https://github.com/jikantoki/surface-driver-installer.git",
+      "post_update": [
+        {
+          "label": ".deb をビルド (build.sh)",
+          "command": ["./build.sh"],
+          "as": "root"
+        },
+        {
+          "label": ".deb をインストール (dist/surface-driver-installer.deb)",
+          "command": ["env", "DEBIAN_FRONTEND=noninteractive", "apt-get", "install", "-y", "--reinstall", "-o", "Dpkg::Use-Pty=0", "./dist/surface-driver-installer.deb"],
+          "as": "root"
+        }
+      ]
+    },
+    {
       "id": "updater",
       "name": "Motivnavi Updater",
       "description": "このアップデーター自身",

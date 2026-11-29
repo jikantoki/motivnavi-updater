@@ -18,6 +18,7 @@ Motivnavi OS にプリインストールされたアプリを、GUI でアップ
   - `/motivnavi/motivnavi-screentweaks`（Motivnavi Screentweaks）… `build-deb.sh` → `apt install ./dist/motivnavi-screentweaks.deb`
   - `/motivnavi/fcitx5-osk-ja`（Fcitx 5 Osk JA）… `./install.sh --install`（ビルドからインストールまで）
   - `/motivnavi/castify`（Castify）… `build.sh` で .deb をビルド → `apt install ./dist/castify.deb`
+  - `/motivnavi/surface-driver-installer`（Surface Driver Installer）… `build.sh` で .deb をビルド → `apt install ./dist/surface-driver-installer.deb`
   - `/motivnavi/updater` … このアップデーター自身。最新の .deb をビルドしてインストールし、新しい版で再起動
 - `/motivnavi` にまだ無いアプリは「未インストール」と表示され、**インストール** ボタンで
   GitHub のリポジトリから `git clone` → インストール処理 まで行えます（「すべてアップデート」でもまとめてインストール）
