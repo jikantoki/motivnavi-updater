@@ -129,6 +129,25 @@
       ]
     },
     {
+      "id": "motivnavi-cast",
+      "name": "Motivnavi Cast",
+      "description": "YouTube キャスト受信・スマホ画面ミラーリング",
+      "path": "/motivnavi/motivnavi-cast",
+      "repo": "https://github.com/jikantoki/motivnavi-cast",
+      "post_update": [
+        {
+          "label": ".deb をビルド (build.sh)",
+          "command": ["./build.sh"],
+          "as": "root"
+        },
+        {
+          "label": ".deb をインストール (dist/motivnavi-cast.deb)",
+          "command": ["env", "DEBIAN_FRONTEND=noninteractive", "apt-get", "install", "-y", "--reinstall", "-o", "Dpkg::Use-Pty=0", "./dist/motivnavi-cast.deb"],
+          "as": "root"
+        }
+      ]
+    },
+    {
       "id": "updater",
       "name": "Motivnavi Updater",
       "description": "このアップデーター自身",
