@@ -148,6 +148,25 @@
       ]
     },
     {
+      "id": "linux-radar",
+      "name": "Linux Radar",
+      "description": "オービス警報アプリ（レー探）",
+      "path": "/motivnavi/linux-radar",
+      "repo": "https://github.com/jikantoki/linux-radar",
+      "post_update": [
+        {
+          "label": ".deb をビルド (build.sh)",
+          "command": ["./build.sh"],
+          "as": "root"
+        },
+        {
+          "label": ".deb をインストール (dist/linux-radar.deb)",
+          "command": ["env", "DEBIAN_FRONTEND=noninteractive", "apt-get", "install", "-y", "--reinstall", "-o", "Dpkg::Use-Pty=0", "./dist/linux-radar.deb"],
+          "as": "root"
+        }
+      ]
+    },
+    {
       "id": "updater",
       "name": "Motivnavi Updater",
       "description": "このアップデーター自身",

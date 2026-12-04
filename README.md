@@ -20,6 +20,7 @@ Motivnavi OS にプリインストールされたアプリを、GUI でアップ
   - `/motivnavi/castify`（Castify）… `build.sh` で .deb をビルド → `apt install ./dist/castify.deb`
   - `/motivnavi/surface-driver-installer`（Surface Driver Installer）… `build.sh` で .deb をビルド → `apt install ./dist/surface-driver-installer.deb`
   - `/motivnavi/motivnavi-cast`（Motivnavi Cast）… `build.sh` で .deb をビルド → `apt install ./dist/motivnavi-cast.deb`
+  - `/motivnavi/linux-radar`（Linux Radar）… `build.sh` で .deb をビルド → `apt install ./dist/linux-radar.deb`
   - `/motivnavi/updater` … このアップデーター自身。最新の .deb をビルドしてインストールし、新しい版で再起動
 - `/motivnavi` にまだ無いアプリは「未インストール」と表示され、**インストール** ボタンで
   GitHub のリポジトリから `git clone` → インストール処理 まで行えます（「すべてアップデート」でもまとめてインストール）
