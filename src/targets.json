@@ -167,6 +167,20 @@
       ]
     },
     {
+      "id": "chromium-settings",
+      "name": "Motivnavi Chromium Settings",
+      "description": "Chromium の初期設定（日本語・Google 検索・ブックマーク）",
+      "path": "/motivnavi/motivnavi-chromium-settings",
+      "repo": "https://github.com/jikantoki/motivnavi-chromium-settings",
+      "post_update": [
+        {
+          "label": "Chromium の初期設定を適用 (chromium-defaults-setup.sh)",
+          "command": ["./chromium-defaults-setup.sh"],
+          "as": "root"
+        }
+      ]
+    },
+    {
       "id": "updater",
       "name": "Motivnavi Updater",
       "description": "このアップデーター自身",
