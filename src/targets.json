@@ -181,6 +181,25 @@
       ]
     },
     {
+      "id": "kde6-touch-start",
+      "name": "KDE6 Touch Start",
+      "description": "タッチでスクロールできるフルスクリーンのスタートメニュー",
+      "path": "/motivnavi/kde6-touch-start",
+      "repo": "https://github.com/jikantoki/kde6-touch-start",
+      "post_update": [
+        {
+          "label": ".deb をビルド (build-deb.sh)",
+          "command": ["./build-deb.sh"],
+          "as": "root"
+        },
+        {
+          "label": ".deb をインストール (dist/kde6-touch-start.deb)",
+          "command": ["env", "DEBIAN_FRONTEND=noninteractive", "apt-get", "install", "-y", "--reinstall", "-o", "Dpkg::Use-Pty=0", "./dist/kde6-touch-start.deb"],
+          "as": "root"
+        }
+      ]
+    },
+    {
       "id": "updater",
       "name": "Motivnavi Updater",
       "description": "このアップデーター自身",
